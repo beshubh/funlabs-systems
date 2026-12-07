@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>funlabs — systems research, for fun &amp; learning</title>
+<meta name="description" content="funlabs is a small laboratory where databases, storage engines and distributed protocols are built from first principles, to learn how they work.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f0ea">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111216">
+<meta property="og:title" content="funlabs — systems research, for fun & learning">
+<meta property="og:description" content="Databases, storage engines and distributed protocols, built from first principles to learn how they work.">
+<meta property="og:url" content="https://funlabs.systems/">
+<meta property="og:image" content="https://funlabs.systems/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/plate.js" defer></script>
+</head>
+<body>
+
+<header class="masthead">
+  <a class="masthead-brand" href="/" aria-label="funlabs.systems, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="20" width="40" height="40"/><circle cx="32" cy="35.7" r="24.3"/><circle class="mark-dot" cx="32" cy="35.7" r="3.2"/></svg>
+    <span>funlabs<span class="dim">.systems</span></span>
+  </a>
+  <p class="masthead-folio">Folio I <span class="sep">·</span> Studies in systems <span class="sep">·</span> MMXXVI</p>
+  <nav class="masthead-nav" aria-label="Primary">
+    <a href="https://hamilton.funlabs.systems">Hamilton DB</a>
+    <a href="https://beshubh.github.io">Notebook</a>
+    <a href="https://github.com/beshubh">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="wordmark">
+    <h1 id="wordmark" class="wordmark rise" style="--d:80ms">
+      <span class="wm-fun">fun</span><span class="wm-labs">labs</span><span class="wm-tld">.systems</span>
+    </h1>
+
+    <div class="lede">
+      <p class="tagline rise" style="--d:260ms">Systems research, for&nbsp;fun <em>&amp;</em>&nbsp;learning.</p>
+      <p class="intro rise" style="--d:380ms">A small laboratory where databases, storage engines and distributed protocols are built from first principles, to find out how they really work. Nothing here is for sale. Everything here is for understanding.</p>
+      <ol class="tenets rise" style="--d:500ms">
+        <li><span class="tn">i.</span> Build it for fun.</li>
+        <li><span class="tn">ii.</span> Build it for learning.</li>
+      </ol>
+    </div>
+
+    <figure class="plate-wrap">
+      <svg id="plate" class="plate" viewBox="0 0 600 640" role="group" aria-labelledby="plate-cap">
+        <!-- corner inscription -->
+        <text class="fade ti ti-lg" x="10" y="34" style="--d:900">Pl. I</text>
+        <text class="fade ti ti-sm minor" x="10" y="54" style="--d:1000">De consensu quinque machinarum</text>
+        <text class="fade t minor" x="590" y="34" text-anchor="end" style="--d:1100">quorum = ⌊n/2⌋ + 1 = 3</text>
+
+        <!-- construction -->
+        <g class="construction" aria-hidden="true">
+          <line class="c draw" pathLength="1" x1="300" y1="70" x2="300" y2="574" style="--d:0"/>
+          <line class="c draw" pathLength="1" x1="52" y1="320" x2="548" y2="320" style="--d:80"/>
+          <path class="c c-faint draw" pathLength="1" d="M110 170 A380 380 0 0 1 490 550" style="--d:400"/>
+          <path class="c c-faint draw" pathLength="1" d="M490 170 A380 380 0 0 0 110 550" style="--d:480"/>
+          <g id="edges-faint" class="c c-faint"></g>
+          <g id="ticks" class="c"></g>
+          <!-- dimension line -->
+          <g class="fade minor" style="--d:1300">
+            <line class="c" x1="30" y1="170" x2="30" y2="550"/>
+            <line class="c" x1="22" y1="170" x2="38" y2="170"/>
+            <line class="c" x1="22" y1="550" x2="38" y2="550"/>
+            <path class="c" d="M26 180 L30 170 L34 180 M26 540 L30 550 L34 540"/>
+            <rect class="paper-fill" x="22" y="262" width="16" height="116"/>
+            <text class="t tg" transform="translate(34 320) rotate(-90)" text-anchor="middle">timeout 150–300 ms</text>
+          </g>
+          <!-- centre mark -->
+          <path class="k thin fade" d="M293 320h14M300 313v14" style="--d:700"/>
+        </g>
+
+        <!-- the figure -->
+        <rect class="k draw" pathLength="1" x="110" y="170" width="380" height="380" style="--d:250"/>
+        <circle class="k draw" pathLength="1" cx="300" cy="320" r="230" transform="rotate(-90 300 320)" style="--d:150"/>
+
+        <g id="edges" aria-hidden="true"></g>
+
+        <!-- replicated log -->
+        <g class="log fade" style="--d:1400" aria-hidden="true">
+          <text class="t tg" x="212" y="402">log</text>
+          <text id="log-note" class="t tg" x="388" y="402" text-anchor="end"></text>
+          <g id="log-cells"></g>
+          <path id="commit-mark" class="commit-mark" d="M0 0 L-4 7 L4 7 Z"/>
+          <text id="commit-label" class="t tg" x="212" y="456">commit 0</text>
+        </g>
+
+        <g id="pulses" aria-hidden="true"></g>
+
+        <!-- machines -->
+        <g id="nodes" class="fade" style="--d:1150">
+          <g class="node" data-role="leader" transform="translate(300 90)"><circle class="node-halo" r="24"/><circle class="node-body" r="15"/><path class="node-x" d="M-6-6L6 6M6-6L-6 6"/><text class="node-id" y="4.5">i</text></g>
+          <g class="node" data-role="follower" transform="translate(518.7 248.9)"><circle class="node-halo" r="24"/><circle class="node-body" r="15"/><path class="node-x" d="M-6-6L6 6M6-6L-6 6"/><text class="node-id" y="4.5">ii</text></g>
+          <g class="node" data-role="follower" transform="translate(435.2 506.1)"><circle class="node-halo" r="24"/><circle class="node-body" r="15"/><path class="node-x" d="M-6-6L6 6M6-6L-6 6"/><text class="node-id" y="4.5">iii</text></g>
+          <g class="node" data-role="follower" transform="translate(164.8 506.1)"><circle class="node-halo" r="24"/><circle class="node-body" r="15"/><path class="node-x" d="M-6-6L6 6M6-6L-6 6"/><text class="node-id" y="4.5">iv</text></g>
+          <g class="node" data-role="follower" transform="translate(81.3 248.9)"><circle class="node-halo" r="24"/><circle class="node-body" r="15"/><path class="node-x" d="M-6-6L6 6M6-6L-6 6"/><text class="node-id" y="4.5">v</text></g>
+        </g>
+        <g class="fade roles" style="--d:1250" aria-hidden="true">
+          <text class="t role" x="300" y="56" text-anchor="middle">leader</text>
+          <text class="t role" x="519" y="286" text-anchor="middle">follower</text>
+          <text class="t role" x="456" y="538" text-anchor="start">follower</text>
+          <text class="t role" x="144" y="538" text-anchor="end">follower</text>
+          <text class="t role" x="81" y="286" text-anchor="middle">follower</text>
+        </g>
+
+        <!-- readout -->
+        <g class="fade readout" style="--d:1500">
+          <line class="c" x1="110" y1="596" x2="490" y2="596"/>
+          <text id="ro-term" class="t" x="110" y="618">term 1</text>
+          <text id="ro-status" class="t" x="490" y="618" text-anchor="end" aria-live="polite">5/5 up · quorum held</text>
+        </g>
+      </svg>
+      <figcaption id="plate-cap" class="plate-cap">
+        <span class="cap-fig">Fig. 1</span>
+        <span class="cap-text">Five machines agreeing on one log, a small Raft simulation. <span class="cap-hint">Click a machine to fail it, and again to revive it. Fail the leader and the rest elect another.</span></span>
+        <span class="mirror" tabindex="0" title="Leonardo kept his notes in mirror-writing. Hover to read.">make it work, then make it fun.</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="works" aria-labelledby="works-h">
+    <header class="section-head">
+      <span class="section-no">§ 2</span>
+      <h2 id="works-h">Index of works</h2>
+      <span class="section-note">catalogued as they leave the bench</span>
+    </header>
+
+    <ol class="index">
+      <li>
+        <a class="row" href="https://hamilton.funlabs.systems">
+          <span class="row-no">No. 01</span>
+          <span class="row-title"><svg class="row-glyph" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 10h21l-7 12H2z"/></svg>hamilton_db</span>
+          <span class="row-desc">A small relational database written in Rust. Row-based, fixed-size pages on disk, Postgres-compatible SQL. Built to learn how databases work from the inside.</span>
+          <span class="row-meta"><span class="row-kind">Rust · storage · SQL</span><span class="row-state live">on the bench</span></span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a class="row" href="https://beshubh.github.io">
+          <span class="row-no">No. 02</span>
+          <span class="row-title"><svg class="row-glyph glyph-notebook" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h18v22H7z M11 5v22"/></svg>The Notebook</span>
+          <span class="row-desc">Working notes from the lab: papers read closely, bugs chased down, and what each experiment ended up teaching.</span>
+          <span class="row-meta"><span class="row-kind">Writing</span><span class="row-state">kept daily-ish</span></span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <div class="row row-empty">
+          <span class="row-no">No. 03</span>
+          <span class="row-title">The next study</span>
+          <span class="row-desc">On the drafting table. Not yet named.</span>
+          <span class="row-meta"><span class="row-state">sketching</span></span>
+          <span class="row-arrow" aria-hidden="true">·</span>
+        </div>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer class="colophon">
+  <div class="colophon-mark">
+    <svg class="mark mark-lg" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="20" width="40" height="40"/><circle cx="32" cy="35.7" r="24.3"/><circle class="mark-dot" cx="32" cy="35.7" r="3.2"/></svg>
+    <p><em>fun</em>labs is kept by <a href="https://beshubh.github.io">Shubham Kumar</a>.</p>
+  </div>
+  <nav class="colophon-nav" aria-label="Elsewhere">
+    <a href="https://hamilton.funlabs.systems">hamilton.funlabs.systems</a>
+    <a href="https://beshubh.github.io">beshubh.github.io</a>
+    <a href="https://github.com/beshubh">github.com/beshubh</a>
+  </nav>
+</footer>
+
+</body>
+</html>
