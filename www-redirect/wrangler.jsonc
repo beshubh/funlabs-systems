@@ -3,6 +3,7 @@
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "routes": [
-    { "pattern": "www.funlabs.systems", "custom_domain": true }
+    { "pattern": "www.funlabs.systems", "custom_domain": true },
+    { "pattern": "shubh.funlabs.systems", "custom_domain": true }
   ]
 }
