@@ -3,30 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Not drawn — funlabs</title>
+<title>Never written · funlabs</title>
 <meta name="robots" content="noindex">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..600;1,400&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500..700&amp;display=swap">
 <link rel="stylesheet" href="/styles.css">
+<script src="/theme.js" defer></script>
 <style>
   .lost { max-width: var(--max); margin: 0 auto; padding: clamp(48px, 10vw, 140px) var(--gutter); display: grid; gap: 28px; justify-items: start; }
-  .lost svg { width: min(320px, 70vw); height: auto; }
-  .lost .k { fill: none; stroke: var(--ink); stroke-width: 1.4; }
-  .lost .c { fill: none; stroke: var(--graphite); stroke-width: .75; stroke-dasharray: 4 5; }
-  .lost .x { stroke: var(--vermilion); stroke-width: 1.6; }
-  .lost h1 { margin: 0; font-weight: 450; font-size: clamp(44px, 7vw, 96px); line-height: 1; letter-spacing: -0.02em; }
-  .lost h1 em { color: var(--lapis); }
+  .lost svg { width: min(200px, 50vw); height: auto; }
+  .lost .k { fill: var(--ink); }
+  .lost .c { fill: none; stroke: var(--graphite); stroke-width: 1; stroke-dasharray: 2 2; }
+  .lost .x { stroke: var(--vermilion); stroke-width: 1.4; }
+  .lost h1 { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(44px, 7vw, 96px); line-height: 1; letter-spacing: -0.045em; }
+  .lost h1 em { color: var(--accent); font-weight: 500; }
   .lost p { margin: 0; max-width: 30em; font-size: 20px; }
   .lost a.back { font-family: var(--mono); font-size: 13px; border-bottom: 1px solid currentColor; }
-  .lost a.back:hover { color: var(--lapis); }
+  .lost a.back:hover { color: var(--accent); }
 </style>
 </head>
 <body>
 <header class="masthead">
   <a class="masthead-brand" href="/" aria-label="funlabs.systems, home">
-    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="20" width="40" height="40"/><circle cx="32" cy="35.7" r="24.3"/><circle class="mark-dot" cx="32" cy="35.7" r="3.2"/></svg>
+    <svg class="mark" viewBox="0 0 50 64" aria-hidden="true"><path d="M14 0h36v14H14zM14 19h18v9H14zM0 33h33v13H0zM14 51h18v13H14z"/><rect class="mark-new" x="38" y="33" width="12" height="13"/></svg>
     <span>funlabs<span class="dim">.systems</span></span>
   </a>
   <p class="masthead-folio">Folio I <span class="sep">·</span> Studies in systems <span class="sep">·</span> MMXXVI</p>
@@ -34,16 +36,17 @@
     <a href="https://hamilton.funlabs.systems">Hamilton DB</a>
     <a href="https://beshubh.github.io">Notebook</a>
     <a href="https://github.com/beshubh">GitHub</a>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme"><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="tt-frame" x="1.5" y="1.5" width="13" height="13"/><path class="tt-half" d="M1.5 1.5h13L1.5 14.5z"/></svg></button>
   </nav>
 </header>
 <main class="lost">
-  <svg viewBox="0 0 64 64" aria-hidden="true">
-    <rect class="c" x="12" y="20" width="40" height="40"/>
-    <circle class="c" cx="32" cy="35.7" r="24.3"/>
-    <path class="x" d="M28 31.7l8 8M36 31.7l-8 8"/>
+  <svg viewBox="-4 -4 58 72" aria-hidden="true">
+    <path class="k" d="M14 0h36v14H14zM14 19h18v9H14zM0 33h33v13H0zM14 51h18v13H14z"/>
+    <rect class="c" x="38" y="33" width="12" height="13"/>
+    <path class="x" d="M40 35l8 9M48 35l-8 9"/>
   </svg>
-  <h1>Fig. 404 <em>— never drawn.</em></h1>
-  <p>This page exists only as construction lines. Perhaps it was sketched and abandoned, or perhaps the link is wrong.</p>
+  <h1>Fig. 404 <em>never written.</em></h1>
+  <p>The block this link points to was never written. Perhaps it was planned and abandoned, or perhaps the link is wrong.</p>
   <a class="back" href="/">← back to Plate I</a>
 </main>
 </body>
