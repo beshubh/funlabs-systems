@@ -101,7 +101,6 @@ a { color: inherit; text-decoration: none; }
 }
 .masthead-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 500; }
 .masthead-brand .mark { width: 17px; height: 22px; }
-.dim { color: var(--graphite); }
 .masthead-folio { margin: 0; color: var(--graphite); text-transform: uppercase; letter-spacing: 0.14em; font-size: 11px; }
 .sep { margin: 0 0.5em; }
 .masthead-nav { justify-self: end; display: flex; align-items: center; gap: 22px; }
@@ -410,7 +409,6 @@ a.row:hover .row-arrow, a.row:focus-visible .row-arrow { transform: translate(3p
   body { font-size: 18px; }
   .masthead { padding-top: 16px; }
   .masthead-nav { gap: 14px; }
-  .masthead-brand > span { display: none; }
   .wm-tld { font-size: 12px; }
   .section-head { grid-template-columns: auto 1fr; }
   .section-note { display: none; }
