@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>funlabs — systems research, for fun &amp; learning</title>
 <meta name="description" content="funlabs is a small laboratory where databases, storage engines and distributed protocols are built from first principles, to learn how they work.">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f0ea">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f0e8">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111216">
 <meta property="og:title" content="funlabs — systems research, for fun & learning">
 <meta property="og:description" content="Databases, storage engines and distributed protocols, built from first principles to learn how they work.">
@@ -13,18 +13,20 @@
 <meta property="og:image" content="https://funlabs.systems/og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..600;1,400&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500..700&amp;display=swap">
 <link rel="stylesheet" href="/styles.css">
+<script src="/theme.js" defer></script>
 <script src="/plate.js" defer></script>
 </head>
 <body>
 
 <header class="masthead">
   <a class="masthead-brand" href="/" aria-label="funlabs.systems, home">
-    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="20" width="40" height="40"/><circle cx="32" cy="35.7" r="24.3"/><circle class="mark-dot" cx="32" cy="35.7" r="3.2"/></svg>
+    <svg class="mark" viewBox="0 0 50 64" aria-hidden="true"><path d="M14 0h36v14H14zM14 19h18v9H14zM0 33h33v13H0zM14 51h18v13H14z"/><rect class="mark-new" x="38" y="33" width="12" height="13"/></svg>
     <span>funlabs<span class="dim">.systems</span></span>
   </a>
   <p class="masthead-folio">Folio I <span class="sep">·</span> Studies in systems <span class="sep">·</span> MMXXVI</p>
@@ -32,6 +34,7 @@
     <a href="https://hamilton.funlabs.systems">Hamilton DB</a>
     <a href="https://beshubh.github.io">Notebook</a>
     <a href="https://github.com/beshubh">GitHub</a>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme"><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="tt-frame" x="1.5" y="1.5" width="13" height="13"/><path class="tt-half" d="M1.5 1.5h13L1.5 14.5z"/></svg></button>
   </nav>
 </header>
 
@@ -167,8 +170,8 @@
 
 <footer class="colophon">
   <div class="colophon-mark">
-    <svg class="mark mark-lg" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="20" width="40" height="40"/><circle cx="32" cy="35.7" r="24.3"/><circle class="mark-dot" cx="32" cy="35.7" r="3.2"/></svg>
-    <p><em>fun</em>labs is kept by <a href="https://beshubh.github.io">Shubham Kumar</a>.</p>
+    <svg class="mark mark-lg" viewBox="0 0 50 64" aria-hidden="true"><path d="M14 0h36v14H14zM14 19h18v9H14zM0 33h33v13H0zM14 51h18v13H14z"/><rect class="mark-new" x="38" y="33" width="12" height="13"/></svg>
+    <p>funlabs is kept by <a href="https://beshubh.github.io">Shubham Kumar</a>.</p>
   </div>
   <nav class="colophon-nav" aria-label="Elsewhere">
     <a href="https://hamilton.funlabs.systems">hamilton.funlabs.systems</a>
